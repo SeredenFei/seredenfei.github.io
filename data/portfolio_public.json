@@ -1,0 +1,130 @@
+{
+  "updatedAt": "2026-11-23 05:08 UTC",
+  "isDemo": true,
+  "quoteSource": "snapshot",
+  "summary": {
+    "nav": 1.245,
+    "totalReturnPct": 24.5,
+    "dayChangePct": 0.0,
+    "cashWeightPct": 13.57,
+    "positionCount": 5
+  },
+  "sectors": [
+    {
+      "sectorZh": "AI 算力与物理仿真底座",
+      "sectorEn": "AI Compute & Simulation",
+      "weightPct": 43.59
+    },
+    {
+      "sectorZh": "具身智能与硬科技终端",
+      "sectorEn": "Embodied AI & Hardware",
+      "weightPct": 28.2
+    },
+    {
+      "sectorZh": "科技指数压舱石",
+      "sectorEn": "Core Tech Index",
+      "weightPct": 14.65
+    },
+    {
+      "sectorZh": "现金与机动仓位",
+      "sectorEn": "Cash & Dry Powder",
+      "weightPct": 13.57
+    }
+  ],
+  "holdings": [
+    {
+      "ticker": "NVDA",
+      "nameZh": "NVIDIA · 英伟达",
+      "nameEn": "NVIDIA Corp.",
+      "sectorZh": "AI 算力与物理仿真底座",
+      "sectorEn": "AI Compute & Simulation",
+      "weightPct": 27.17,
+      "returnPct": 33.82,
+      "dayChangePct": 0.0,
+      "thesisZh": "作为 Isaac Lab / PhysX 与大模型训练的日常深度用户，CUDA 生态、NVLink 互联与 Omniverse 合成数据管线共同构成了具身智能时代最难迁移的算力税底座。",
+      "thesisEn": "First-hand user of Isaac Lab/PhysX: CUDA, NVLink, and Omniverse synthetic simulation form the most durable infrastructure moat for embodied AI."
+    },
+    {
+      "ticker": "TSM",
+      "nameZh": "TSMC · 台积电",
+      "nameEn": "Taiwan Semiconductor",
+      "sectorZh": "AI 算力与物理仿真底座",
+      "sectorEn": "AI Compute & Simulation",
+      "weightPct": 16.42,
+      "returnPct": 29.05,
+      "dayChangePct": 0.0,
+      "thesisZh": "先进制程（N3/N2）与 CoWoS 封装产能是云端训练芯片及高算力边缘端侧 Orin/Thor 芯片的共同物理瓶颈，具备极强的定价权确定性。",
+      "thesisEn": "Leading-edge N3/N2 nodes and CoWoS packaging remain the shared physical bottleneck across cloud training silicon and edge robotics SoCs."
+    },
+    {
+      "ticker": "1810.HK",
+      "nameZh": "小米集团-W",
+      "nameEn": "Xiaomi Corp.",
+      "sectorZh": "具身智能与硬科技终端",
+      "sectorEn": "Embodied AI & Hardware",
+      "weightPct": 14.86,
+      "returnPct": 45.64,
+      "dayChangePct": 0.0,
+      "thesisZh": "消费电子与智能电车规模化供应链带来的电机、电池、压铸与端侧 AI 协同能力，是中国硬科技制造体系高周转效率的代表样本。",
+      "thesisEn": "High-velocity consumer + EV supply-chain synergy across motors, batteries, die-casting, and edge AI deployment."
+    },
+    {
+      "ticker": "QQQ",
+      "nameZh": "纳斯达克 100 指数 ETF",
+      "nameEn": "Invesco QQQ Trust",
+      "sectorZh": "科技指数压舱石",
+      "sectorEn": "Core Tech Index",
+      "weightPct": 14.65,
+      "returnPct": 15.53,
+      "dayChangePct": 0.0,
+      "thesisZh": "以低摩擦宽基仓位承接云计算、软件生态与 AI 应用层利润兑现，平滑单一硬件周期波动。",
+      "thesisEn": "Low-friction core index ballast capturing cloud hyperscaler and AI application monetization while dampening single-stock cyclicality."
+    },
+    {
+      "ticker": "TSLA",
+      "nameZh": "Tesla · 特斯拉",
+      "nameEn": "Tesla Inc.",
+      "sectorZh": "具身智能与硬科技终端",
+      "sectorEn": "Embodied AI & Hardware",
+      "weightPct": 13.34,
+      "returnPct": 22.94,
+      "dayChangePct": 0.0,
+      "thesisZh": "重点跟踪端到端视觉世界模型（FSD）向人形机器人 Optimus（自研线性/旋转执行器与灵巧手量产降本）的跨形态工程复用进度。",
+      "thesisEn": "Tracking end-to-end world-model transfer from FSD into Optimus humanoid custom actuator mass-manufacturing and dexterous manipulation."
+    }
+  ],
+  "navSeries": [
+    {
+      "date": "2026-05-01",
+      "nav": 1.0
+    },
+    {
+      "date": "2026-06-01",
+      "nav": 1.038
+    },
+    {
+      "date": "2026-07-01",
+      "nav": 1.084
+    },
+    {
+      "date": "2026-08-01",
+      "nav": 1.061
+    },
+    {
+      "date": "2026-09-01",
+      "nav": 1.129
+    },
+    {
+      "date": "2026-10-01",
+      "nav": 1.186
+    },
+    {
+      "date": "2026-11-01",
+      "nav": 1.234
+    },
+    {
+      "date": "2026-11-23",
+      "nav": 1.245
+    }
+  ]
+}
